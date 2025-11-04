@@ -27,4 +27,5 @@ I've been using these sort of websites since my teen years, I'm excited to make 
 ### First Commit
 - Created project
 - Established components necessary for site
+
 *Excited to start this one!*
